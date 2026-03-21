@@ -1,4 +1,4 @@
-# things3-mcp
+# Just Claude Things
 
 An MCP server that lets Claude read and write your Things 3 tasks on macOS via AppleScript.
 
