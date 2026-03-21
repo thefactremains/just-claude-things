@@ -1,0 +1,40 @@
+{
+  "name": "just-claude-things",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MCP server that bridges Claude to Things 3 on macOS via JXA/AppleScript",
+  "main": "dist/index.js",
+  "bin": {
+    "just-claude-things": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "mcp",
+    "things3",
+    "things",
+    "todo",
+    "applescript",
+    "claude",
+    "model-context-protocol"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist"
+  ]
+}
