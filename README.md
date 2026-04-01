@@ -11,7 +11,24 @@ An MCP server that lets Claude read and write your Things 3 tasks on macOS via A
 
 ## Quick Start
 
-### Claude Desktop
+### One-line installer (recommended)
+
+The interactive installer checks prerequisites, clones the repo, builds, and auto-configures Claude Desktop and Claude Code:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/Phantazein-apps/just-claude-things/main/install-just-claude-things | bash
+```
+
+The installer will:
+1. Verify macOS, Node.js 18+, and Things 3
+2. Clone this repo to `~/just-claude-things` (or your chosen directory)
+3. Install dependencies and build
+4. Auto-detect and configure Claude Desktop and Claude Code
+5. Guide you through macOS Automation permissions
+
+### Manual setup
+
+#### Claude Desktop
 
 Add to your `~/Library/Application Support/Claude/claude_desktop_config.json`:
 
@@ -26,7 +43,7 @@ Add to your `~/Library/Application Support/Claude/claude_desktop_config.json`:
 }
 ```
 
-### Claude Code
+#### Claude Code
 
 ```bash
 claude mcp add things3 -- npx -y things3-mcp
